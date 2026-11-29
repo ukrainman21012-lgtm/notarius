@@ -378,7 +378,7 @@
         'Бажана дата: ' + date + '\n' +
         'Опис: ' + message;
       const subject = encodeURIComponent('Заявка на консультацію — ' + name);
-      window.location.href = 'mailto:inna-berezhnaya@ukr.net?subject=' + subject + '&body=' + encodeURIComponent(text);
+      window.location.href = 'mailto:inna-berezhnaya14@ukr.net?subject=' + subject + '&body=' + encodeURIComponent(text);
       $('#formSuccess').hidden = false;
     });
   }
